@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌤️ Fuzzy Weather Prediction</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🌤️ Fuzzy Weather Prediction</h1>
+
+    <div class="card">
+      <label>Temperature (°C):</label>
+      <input type="number" id="temp" placeholder="Enter temperature">
+
+      <label>Humidity (%):</label>
+      <input type="number" id="hum" placeholder="Enter humidity">
+
+      <label>Wind Speed (km/h):</label>
+      <input type="number" id="wind" placeholder="Enter wind speed">
+
+      <button onclick="predictWeather()">Predict Weather</button>
+    </div>
+
+    <div id="result" class="result-box"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
